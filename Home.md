@@ -3,7 +3,6 @@ Welcome to the parking-system wiki!
 Step by step development process
 
 1. Run command
-
 $ nvm install 18.0.0
 
 2. Run command 
