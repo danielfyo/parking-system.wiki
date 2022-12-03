@@ -1,5 +1,6 @@
 Welcome to the parking-system wiki!
-Install[​]
+
+Step by step development process
 
 1. Run command
 
