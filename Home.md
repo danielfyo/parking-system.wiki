@@ -16,3 +16,12 @@ $ npx create-react-app parking-system --template typescript
 
 5. test api with[Json Place holder](https://jsonplaceholder.typicode.com/)
 
+6. Run command
+$ yarn add antd
+
+7. Run command
+$ yarn add @craco/craco
+
+
+
+
