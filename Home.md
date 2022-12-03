@@ -1,13 +1,13 @@
 Welcome to the parking-system wiki!
 Install[​]
 
-(https://redux-saga.js.org/docs/introduction/GettingStarted/#install)
-$ npm install redux-saga
-or
-$ yarn add redux-
+1. Run command
 
-nvm version 
-v18.0.0
+$ nvm install 18.0.0
 
-npx create-react-app parking-system
+2. Run command 
+$ yarn add redux-saga
+
+3. Run command
+$ npx create-react-app parking-system
 
